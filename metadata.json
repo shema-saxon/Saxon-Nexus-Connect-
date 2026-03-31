@@ -1,0 +1,8 @@
+{
+  "name": "Saxon Connect",
+  "description": "A high-performance communication platform with secure group messaging, private chats, admin controls, and integrated media recording capabilities.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
